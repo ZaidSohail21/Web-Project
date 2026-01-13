@@ -1,0 +1,74 @@
+/* ---- Layout ---- */
+.flex { display: flex; }
+.grid { display: grid; }
+.hidden { display: none; }
+
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.flex-col { flex-direction: column; }
+
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+.h-screen { height: 100vh; }
+
+/* ---- Spacing ---- */
+.p-2 { padding: .5rem; }
+.p-3 { padding: .75rem; }
+.p-4 { padding: 1rem; }
+.p-6 { padding: 1.5rem; }
+.p-8 { padding: 2rem; }
+
+.px-4 { padding-inline: 1rem; }
+.px-6 { padding-inline: 1.5rem; }
+.py-2 { padding-block: .5rem; }
+.py-24 { padding-block: 6rem; }
+.py-32 { padding-block: 8rem; }
+
+.mt-6 { margin-top: 1.5rem; }
+.mt-12 { margin-top: 3rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-12 { margin-bottom: 3rem; }
+.gap-4 { gap: 1rem; }
+.gap-6 { gap: 1.5rem; }
+
+/* ---- Colors ---- */
+.bg-black { background: #000; }
+.bg-white { background: #fff; }
+.bg-gray-50 { background: #f9fafb; }
+.bg-gray-900 { background: #111827; }
+.bg-red-600 { background: #dc2626; }
+.bg-red-700:hover { background: #b91c1c; }
+
+.text-white { color: #fff; }
+.text-gray-400 { color: #9ca3af; }
+.text-gray-500 { color: #6b7280; }
+.text-red-600 { color: #dc2626; }
+
+/* ---- Typography ---- */
+.text-sm { font-size: .875rem; }
+.text-lg { font-size: 1.125rem; }
+.text-xl { font-size: 1.25rem; }
+.text-4xl { font-size: 2.25rem; }
+.text-6xl { font-size: 3.75rem; }
+
+.font-bold { font-weight: 700; }
+.font-extrabold { font-weight: 800; }
+
+/* ---- Borders ---- */
+.border { border: 1px solid #e5e7eb; }
+.border-gray-800 { border-color: #1f2937; }
+.rounded-full { border-radius: 9999px; }
+.rounded-xl { border-radius: 1rem; }
+
+/* ---- Hover / Transition ---- */
+.transition { transition: .3s ease; }
+.hover\:bg-red-700:hover { background: #b91c1c; }
+
+/* ---- Responsive ---- */
+@media (min-width: 768px) {
+  .md\:flex { display: flex; }
+  .md\:hidden { display: none; }
+  .md\:grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .md\:grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+}
